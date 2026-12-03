@@ -1,11 +1,7 @@
 name: Build and Push Backend to Amazon ECR
 
+# Disabled automatic triggers: backend is now auto-deployed by Render on push to main.
 on:
-  push:
-    branches: [ main ]
-    paths:
-      - 'backend/**'
-      - '.github/workflows/deploy-backend.yml'
   workflow_dispatch:
 
 permissions:
